@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/main.css">
+    <link rel="stylesheet" href="./src/entypo.css">
+</head>
+
+<body>
+    <h1>Super Pass</h1>
+    <main>
+        <div class="loading">
+            <div>
+                <i class="iconoir-refresh-double"></i>
+                <strong></strong>
+            </div>
+        </div>
+        <div class="toast">
+            <strong></strong>
+        </div>
+        <div class="welcome">
+            <div class="content welcome">
+                <div class="generator">
+                    <h2>Password Generator</h2>
+                    <small>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore necessitatibus recusandae
+                        veniam
+                        consectetur explicabo ullam quam temporibus officia voluptas ratione.
+                    </small>
+                    <div class="input">
+                        <i class="iconoir-globe"></i>
+                        <input autocomplete="off" type="text" id="website-input" placeholder="Website or App">
+                    </div>
+                    <div>
+                        <h4>Password Strength</h4>
+                        <div class="options">
+                            <button id="strength-btn" data-strength="easy" class="active">Easy</button>
+                            <button id="strength-btn" data-strength="medium">Medium</button>
+                            <button id="strength-btn" data-strength="hard">Hard</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <footer>
+                <button id="generate-btn" disabled>Generate</button>
+                <div class="options">
+                    <button data-screen="save">Save Online</button>
+                    <button data-screen="passwords">Passwords</button>
+                </div>
+            </footer>
+        </div>
+
+
+        <!-- Passwords  -->
+
+        <div class="passwords">
+            <h2>Passwords List</h2>
+            <div class="content">
+                <div class="password">
+                    <i class="iconoir-globe"></i>
+                    <div class="password-website">
+                        <strong>Facebook</strong>
+                        <small>uvuye7&vUYhveud6</small>
+                    </div>
+                    <div class="options">
+                        <button>
+                            <i class="iconoir-globe"></i>
+                        </button>
+                        <button>
+                            <i class="iconoir-globe"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <div class="options">
+                    <button data-screen="save">Save Online</button>
+                    <button data-screen="welcome" id="passwords-btn">New Password</button>
+                </div>
+            </footer>
+        </div>
+
+
+
+        <!-- Save Online -->
+        <div class="save">
+            <div class="content">
+                <div class="email">
+                    <h2>Save Passwords Online</h2>
+                    <small>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore necessitatibus recusandae
+                        veniam
+                        consectetur explicabo ullam quam temporibus officia voluptas ratione.
+                    </small>
+                    <div class="input">
+                        <i class="iconoir-mail-solid"></i>
+                        <input value="o@o.com" autocomplete="off" type="email" id="email-input"
+                            placeholder="Enter Your Email">
+                    </div>
+
+                </div>
+
+            </div>
+            <footer>
+                <button id="send-code-btn" disabled>Send Code</button>
+                <div class="options">
+                    <button data-screen="welcome">Back</button>
+                </div>
+            </footer>
+        </div>
+
+
+        <!-- confirm otp  -->
+        <div class="confirm">
+            <div class="content">
+                <div class="email">
+                    <h2>Confirm Your Email</h2>
+                    <small>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore necessitatibus recusandae
+                        veniam
+                        consectetur explicabo ullam quam temporibus officia voluptas ratione.
+                    </small>
+                    <div class="otp">
+                        <input pattern="0-9" autocomplete="off" maxlength="1" type="text">
+                        <input autocomplete="off" maxlength="1" type="text">
+                        <input autocomplete="off" maxlength="1" type="text">
+                        <input autocomplete="off" maxlength="1" type="text">
+                        <input autocomplete="off" maxlength="1" type="text">
+                        <input autocomplete="off" maxlength="1" type="text">
+                    </div>
+                </div>
+
+            </div>
+            <footer>
+                <button id="confirm-btn" disabled>Confirm</button>
+                <div class="options">
+                    <button data-screen="save">Edit Email</button>
+                    <button data-screen="welcome">Cancel</button>
+                </div>
+            </footer>
+        </div>
+    </main>
+    <script src="./src/main.js"></script>
+    <script src="./src/js/supabase.js"></script>
+</body>
+
+</html>
